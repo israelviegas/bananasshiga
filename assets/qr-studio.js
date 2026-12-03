@@ -1,5 +1,5 @@
 (() => {
-  const BASE_URL_STORAGE = 'bananas_shiga_qr_base_url';
+  const BASE_URL_STORAGE = 'bananas_shiga_qr_base_url_v2';
 
   const BRAND = {
     nome: 'Bananas S.HIGA',
@@ -12,7 +12,7 @@
     endereco: 'Rua Manuel Emídio, 176 – Vila Nova Paulicéia – São Paulo/SP',
     mapsUrl:
       'https://www.google.com/maps/search/?api=1&query=Rua+Manuel+Em%C3%ADdio+176+Vila+Nova+Paulic%C3%A9ia+S%C3%A3o+Paulo+SP',
-    defaultSiteUrl: 'https://bananasshiga.pages.dev',
+    defaultSiteUrl: 'https://www.bananasshiga.com.br',
     defaultColor: '#183622',
     leafMid: '#224b30',
     bananaYellow: '#ffcb05',
@@ -169,9 +169,9 @@
                 type="text"
                 id="baseUrlInput"
                 value="${escapeXml(defaultOrigin)}"
-                placeholder="https://bananasshiga.pages.dev"
+                placeholder="https://www.bananasshiga.com.br"
               />
-              <small>Ao publicar o site na Cloudflare Pages ou registrar o domínio, basta colar o link aqui.</small>
+              <small>Endereço oficial configurado para www.bananasshiga.com.br (você pode alterar se desejar gerar QR Code para outro link).</small>
             </div>
 
             <div class="qr-field" id="slugFieldWrap">

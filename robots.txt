@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /gerador-qr/
 
-# Ao publicar no domínio definitivo, descomente e atualize a linha abaixo:
-# Sitemap: https://SEU-DOMINIO.com.br/sitemap.xml
+Sitemap: https://www.bananasshiga.com.br/sitemap.xml
